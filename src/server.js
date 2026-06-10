@@ -52,7 +52,7 @@ app.use(helmet());
 const allowedOrigins = [
   "http://localhost:5173",
   "http://localhost:4200",
-  "https://collageerpbackend.onrender.com"
+  "https://collageerpfrontend.onrender.com"
 ];
 
 app.use(cors({
